@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <label for="">Sub 1 marks:</label>
+    <input id="a" type="number">
+    <br><br>
+
+    <label for="">Sub 2 marks:</label>
+    <input id="b" type="number">
+    <br><br>
+
+    <label for="">Sub 3 marks:</label>
+    <input id="d" type="number">
+    <br><br>
+
+    <button onclick="cal()">Answer</button>
+    <br><br>
+
+    <h1>Output</h1>
+    <h2 id="c">****</h2>
+
+    <script>
+        function cal() {
+            n1 = Number(document.getElementById("a").value);
+            n2 = Number(document.getElementById("b").value);
+            n3 = Number(document.getElementById("d").value);
+
+
+            res = n1 + n2 + n3;
+            per = (res / 300) * 100;
+            document.getElementById("c").innerHTML = "Total of 3 subjects = " + res + " \nPercentage of 3 subjects = " +
+                per +
+                " %";;
+
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <label for="">pricipal:</label>
+    <input id="a" type="number">
+    <br><br>
+    <label for="">Rate of intreset:</label>
+    <input id="b" type="number">
+    <br><br>
+
+    <label for="">Time:</label>
+    <input id="c" type="number">
+
+    <br><br>
+    <button onclick="si()">Answer</button>
+    <br><br>
+    <h1>Output</h1>
+    <h2 id="d">****</h2>
+
+    <script>
+        function si() {
+            n1 = Number(document.getElementById("a").value);
+            n2 = Number(document.getElementById("b").value);
+            n3 = Number(document.getElementById("c").value);
+
+            s = (n1 * n2 * n3) / 100;
+            document.getElementById("d").innerHTML = s;
+        }
+    </script>
+</body>
+
+</html>

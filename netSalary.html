@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <label for="">Basic Salary:</label>
+    <input id="a" type="number">
+    <br><br>
+    <label for="">HRA</label>
+    <input id="b" type="number">
+
+    <br><br>
+
+    <label for="">TRA:</label>
+    <input id="c" type="number">
+    <br><br>
+    <label for="">Bonus:</label>
+    <input id="d" type="number">
+
+    <br><br>
+    <button onclick="net()">Answer</button>
+    <br><br>
+
+    <h1>Output</h1>
+    <h2 id="e">****</h2>
+
+    <script>
+        function net() {
+            n1 = Number(document.getElementById("a").value);
+            n2 = Number(document.getElementById("b").value);
+            n3 = Number(document.getElementById("b").value);
+            n4 = Number(document.getElementById("b").value);
+            gs = n1 + n2 + n3 + n4;
+            document.getElementById("e").innerHTML = gs;
+        }
+    </script>
+</body>
+
+</html>

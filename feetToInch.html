@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <label for="">Feet:</label>
+    <input id="a" type="number">
+    <br><br>
+
+
+
+    <button onclick="inch()">Answer</button>
+    <br><br>
+    <h1>Output</h1>
+    <h2 id="c">****</h2>
+
+    <script>
+        function inch() {
+            n1 = Number(document.getElementById("a").value);
+            res = n1 * 12;
+            document.getElementById("c").innerHTML = res + " Inch";
+
+
+
+
+        }
+    </script>
+</body>
+
+</html>
